@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="imc.css">
+    <title>CALCUL DE IMC</title>
+
+<div class="container">
+        <h1>Calculatrice d'IMC</h1>
+
+        <div class="input-group">
+            <label for="poids">Poids (kg) :</label>
+            <input type="number" id="poids" placeholder="Entrez votre poids">
+        </div>
+
+        <div class="input-group">
+            <label for="taille">Taille (cm) :</label>
+            <input type="number" id="taille" placeholder="Entrez votre taille">
+        </div>
+
+        <button onclick="calculerIMC()">Calculer l'IMC</button>
+
+        <div id="resultat" class="result-area" style="display: none;">
+            <p id="imc-valeur"></p>
+            <p id="imc-statut" style="font-weight: bold;"></p>
+            <p id="imc-conseil" class="warning-text"></p>
+        </div>
+    </div>
+
+    <script src="script imc.js"></script>
+</body>
+</html>
+ </html>
